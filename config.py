@@ -21,7 +21,7 @@ Describe what participants need to solve, the rules, and what makes a good submi
 
 # HuggingFace dataset used to persist registrations & submissions
 # The dataset must have two configs (subsets): "registrations" and "submissions"
-HF_DATASET_PATH = "EmmaScharfmann/challenge-template"
+HF_DATASET_PATH = "your-org/challenge-template"
 
 # Column schemas written to the dataset
 REGISTRATION_COLUMNS = ["timestamp", "name", "email", "affiliation", "team_name"]

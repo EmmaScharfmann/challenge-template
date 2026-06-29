@@ -121,7 +121,10 @@ git remote add space https://huggingface.co/spaces/your-org/your-space
 git push space main
 ```
 
-Or connect your GitHub repo directly from the Space settings page.
+If you're running into some conflicts, override the settings selected on the space initial configuration by running:
+```bash
+git push space main --force
+```
 
 ### 3. Add your HF token as a Secret
 
